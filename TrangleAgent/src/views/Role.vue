@@ -334,12 +334,12 @@
 import { ref, onMounted, reactive, computed } from 'vue';
 import { message, Modal } from 'ant-design-vue';
 import { EyeOutlined, EditOutlined, DeleteOutlined } from '@ant-design/icons-vue';
-import { getApiRoleList } from '../api/controller/Role/getApiRoleList';
-import { postApiRoleCreate } from '../api/controller/Role/postApiRoleCreate';
-import { putApiRoleUpdate } from '../api/controller/Role/putApiRoleUpdate';
-import { deleteApiRoleDelete } from '../api/controller/Role/deleteApiRoleDelete';
-import { getApiDepartmentView } from '../api/controller/Department/getApiDepartmentView';
-import { getApiUserView } from '../api/controller/User/getApiUserView';
+import { getApiRoleList } from '../api/controller/JiaoSe/getApiRoleList';
+import { postApiRoleCreate } from '../api/controller/JiaoSe/postApiRoleCreate';
+import { putApiRoleUpdate } from '../api/controller/JiaoSe/putApiRoleUpdate';
+import { deleteApiRoleDelete } from '../api/controller/JiaoSe/deleteApiRoleDelete';
+import { getApiDepartmentView } from '../api/controller/BuMen/getApiDepartmentView';
+import { getApiUserView } from '../api/controller/YongHu/getApiUserView';
 
 // 定义接口类型 (简单复用，实际应从 generated types 导入)
 interface Role {

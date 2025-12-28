@@ -164,8 +164,8 @@ import { ref, reactive, onMounted } from 'vue'
 import { useRouter } from 'vue-router'
 import { message } from 'ant-design-vue'
 import { EditOutlined, SaveOutlined } from '@ant-design/icons-vue'
-import { getApiUserView } from '../api/controller/User/getApiUserView'
-import { putApiUserUpdate } from '../api/controller/User/putApiUserUpdate'
+import { getApiUserView } from '../api/controller/YongHu/getApiUserView'
+import { putApiUserUpdate } from '../api/controller/YongHu/putApiUserUpdate'
 import dayjs from 'dayjs'
 
 const router = useRouter()
